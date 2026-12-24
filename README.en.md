@@ -22,6 +22,14 @@ Full page (what each piece does + step-by-step instructions): **https://inematds
 | 4 | 💬 lead-comenta | Free resource page for people who comment, plus ready-to-use reply messages | [guide](https://inematds.github.io/lead-comenta/guia/en/) |
 | 5 | 🧹 Course | Hand the tedious work to an agent — 8 lessons, through chat or the terminal | [course](https://inematds.github.io/trabalho-chato-ao-agente-v72/en/) |
 
+## How much it costs
+
+The guide, the four tools, and the course are free. For the text and the carousel, you need a paid Claude plan (Pro or higher): check the price on the official site. The cover art uses your ChatGPT account and is optional. The tools don't use an API key or charge per use.
+
+- **🧠 AI:** Claude Code writes the headlines, ideas, slides, and the guide for commenters. Codex makes the cover art, if you want it. Each one uses up your account's limit.
+- **⚙️ Software, no AI:** The radar finds and scores the news, muse compares the videos on your channels, and the carousel draws and checks the slides. None of this uses AI.
+- **🔌 External service:** News sites, public YouTube data, and GitHub, all at no cost. The material's page stays online for free through GitHub Pages.
+
 ## The process, from start to finish
 
 | Step | What | Command | Who does it |

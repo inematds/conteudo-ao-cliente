@@ -140,7 +140,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">En resumen</span>
+  <span class="kicker chip">Para qué sirve esta guía</span>
   <p>Esta página reúne cinco piezas que ya existen por separado en INEMA (el club gratuito de IA en inema.club) y muestra cómo encajan. Son cuatro herramientas gratuitas que funcionan en la terminal de tu computadora con ayuda de Claude Code (un asistente de IA que trabaja allí), y un curso breve. Sirven para quienes crean contenido (por su cuenta o en una empresa pequeña) y se pierden entre elegir el tema, producir, publicar y responder. Cada pieza se ocupa de una etapa: encontrar el tema del día, ver qué ya funcionó en tus canales, armar el carrusel, entregar el material a quienes comentan y pasar el resto de la rutina a un agente. Cada pieza tiene su guía y funciona por separado. Puedes usar una sola o las cinco juntas.</p>
   <div class="card" style="margin-top:20px;border-color:var(--amb)"><h3>⚠️ Antes de instalar: vienen configuradas para INEMA</h3><p>Las cuatro herramientas son las que INEMA usa a diario y funcionan tal como están aquí. El radar solo incluye temas de inteligencia artificial. Los textos generados (titulares, ideas, guías y respuestas) salen en portugués; algunos usan la voz de quienes enseñan IA. El carrusel viene con la marca, los colores y la portada de INEMA, y la página de lead-comenta lleva el nombre INEMA en el título y en el pie de página. Cambiar el nombre, el @ y los hashtags es fácil (en el <code>PERFIL.md</code> del carrusel). Para cambiar los colores, el idioma y lo demás hay que editar los archivos; Claude Code puede ayudarte. Si creas contenido de IA en portugués, puedes usarlas tal como están. En el carrusel, la diapositiva final sugiere un enlace de inema.club como material gratuito (cámbialo por el tuyo), y la portada lleva la marca INEMA.CLUB; no le pidas que "publique", porque su publicación automática usa la cuenta de INEMA.</p></div>
 </div></section><section id="video" data-gv-secao><div class="wrap"><p style="font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--amb,var(--fill,#FACC15));margin:0 0 6px">Videos</p><h2>Mira el proyecto en video</h2>
@@ -202,6 +202,31 @@
       <p style="margin-top:.9em"><a class="btn" href="https://inematds.github.io/trabalho-chato-ao-agente-v72/es/" target="_blank" rel="noopener">Abrir el curso</a></p></div>
   </div>
 </div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Cuánto cuesta</span>
+<h2>Qué es gratis y qué gasta IA</h2>
+<p class="sub">La guía, las cuatro herramientas y el curso son gratuitos. Para los textos y el carrusel, necesitas un plan de pago de Claude (Pro o superior): consulta el precio en el sitio oficial. El arte de la portada usa tu cuenta de ChatGPT y es opcional. Las herramientas no usan clave de API ni cobran por uso.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Claude Code escribe titulares, ideas, diapositivas y la guía de quienes comentan. Codex hace el arte de la portada, si quieres. Cada uno gasta el límite de tu cuenta.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sin IA</h3><p>El radar busca y puntúa las noticias, el muse compara los videos de tus canales y el carrusel dibuja y revisa las diapositivas. Nada de esto gasta IA.</p></div>
+<div class="cu-c"><h3>🔌 Servicio externo</h3><p>Sitios de noticias, datos públicos de YouTube y GitHub, todo sin costo. La página del material queda en línea gratis mediante GitHub Pages.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quién lo hace</th><th>Qué gasta</th><th>Dónde se cambia el modelo</th></tr>
+<tr><td data-l="Etapa">Encontrar los 6 temas del día</td><td data-l="Quién lo hace">⚙️ radar-pautas</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Pedir titular, gancho y formato (opcional)</td><td data-l="Quién lo hace">🧠 Claude Code</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo predeterminado de tu Claude Code</td></tr>
+<tr><td data-l="Etapa">Ver qué videos superaron lo normal del canal</td><td data-l="Quién lo hace">⚙️ muse-canais</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Generar 8 ideas de video (opcional)</td><td data-l="Quién lo hace">🧠 Claude Code</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo predeterminado de tu Claude Code</td></tr>
+<tr><td data-l="Etapa">Armar el carrusel</td><td data-l="Quién lo hace">🧠 Claude Code</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Crear el arte de la portada (opcional)</td><td data-l="Quién lo hace">🧠 Codex</td><td data-l="Qué gasta">límite de tu cuenta de ChatGPT</td><td data-l="Dónde se cambia el modelo">el modelo predeterminado de tu Codex</td></tr>
+<tr><td data-l="Etapa">Escribir la guía y las respuestas para quienes comentan</td><td data-l="Quién lo hace">🧠 Claude Code</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo predeterminado de tu Claude Code</td></tr>
+<tr><td data-l="Etapa">Revisar, aprobar y publicar</td><td data-l="Quién lo hace">🙋 tú</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+</table></div>
+<p class="cu-n">Este repositorio solo tiene la página; el código está en el repositorio de cada herramienta, y los scripts no fijan modelo: se usa el predeterminado de tu Claude Code o Codex.</p>
+</div></section>
+
+<!-- SEM-KIT: O repositório só tem a página do guia; cada ferramenta e o curso ficam em repositórios próprios. -->
 
 <section id="pre"><div class="wrap">
   <span class="chip">Requisitos</span>

@@ -140,7 +140,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">In short</span>
+  <span class="kicker chip">What this guide is for</span>
   <p>This page brings together five pieces that already exist separately at INEMA (the free AI club at inema.club) and shows how they fit together. There are four free tools that run in your computer's terminal with help from Claude Code (an AI assistant that works there), and one short course. They're for people who create content (on their own or at a small company) and get lost between choosing a topic, producing, publishing, and replying. Each piece handles one step: finding today's topic, seeing what has already worked on your channels, building the carousel, delivering material to commenters, and handing the rest of the routine to an agent. Each has its own guide and works on its own. You can use one or all five together.</p>
   <div class="card" style="margin-top:20px;border-color:var(--amb)"><h3>⚠️ Before installing: these tools are set up for INEMA</h3><p>These are the four tools INEMA uses every day, and they work as shown here. The radar only covers AI topics. Generated text (headlines, ideas, guides, and replies) is in Portuguese, sometimes in the voice of someone who teaches AI. The carousel comes with INEMA's brand, colors, and cover art, and the lead-comenta page has INEMA in its title and footer. Changing the name, @, and hashtags is easy (in the carousel's <code>PERFIL.md</code>). Changing colors, language, and the rest means editing files, which Claude Code can help you with. If you create AI content in Portuguese, they work as shown. In the carousel, the final slide suggests an inema.club link as the free material (swap it for yours), and the cover carries the INEMA.CLUB brand; don't ask it to "post", because its automatic posting uses INEMA's account.</p></div>
 </div></section><section id="video" data-gv-secao><div class="wrap"><p style="font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--amb,var(--fill,#FACC15));margin:0 0 6px">Videos</p><h2>See the project on video</h2>
@@ -202,6 +202,31 @@
       <p style="margin-top:.9em"><a class="btn" href="https://inematds.github.io/trabalho-chato-ao-agente-v72/en/" target="_blank" rel="noopener">Open the course</a></p></div>
   </div>
 </div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide, the four tools, and the course are free. For the text and the carousel, you need a paid Claude plan (Pro or higher): check the price on the official site. The cover art uses your ChatGPT account and is optional. The tools don't use an API key or charge per use.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>Claude Code writes the headlines, ideas, slides, and the guide for commenters. Codex makes the cover art, if you want it. Each one uses up your account's limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>The radar finds and scores the news, muse compares the videos on your channels, and the carousel draws and checks the slides. None of this uses AI.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>News sites, public YouTube data, and GitHub, all at no cost. The material's page stays online for free through GitHub Pages.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Find the day's 6 topics</td><td data-l="Who does it">⚙️ radar-pautas</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Ask for a headline, hook, and format (optional)</td><td data-l="Who does it">🧠 Claude Code</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">your Claude Code's default model</td></tr>
+<tr><td data-l="Step">See which videos beat the channel's usual numbers</td><td data-l="Who does it">⚙️ muse-canais</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Generate 8 video ideas (optional)</td><td data-l="Who does it">🧠 Claude Code</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">your Claude Code's default model</td></tr>
+<tr><td data-l="Step">Build the carousel</td><td data-l="Who does it">🧠 Claude Code</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the open session's model</td></tr>
+<tr><td data-l="Step">Create the cover art (optional)</td><td data-l="Who does it">🧠 Codex</td><td data-l="What it uses">your ChatGPT account's limit</td><td data-l="Where to change the model">your Codex's default model</td></tr>
+<tr><td data-l="Step">Write the guide and the replies for commenters</td><td data-l="Who does it">🧠 Claude Code</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">your Claude Code's default model</td></tr>
+<tr><td data-l="Step">Check, approve, and post</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+</table></div>
+<p class="cu-n">This repository contains only the page; the code lives in each tool's repository, and the scripts don't pin a model: they use your Claude Code or Codex default.</p>
+</div></section>
+
+<!-- SEM-KIT: O repositório só tem a página do guia; cada ferramenta e o curso ficam em repositórios próprios. -->
 
 <section id="pre"><div class="wrap">
   <span class="chip">Prerequisites</span>

@@ -22,6 +22,14 @@ Página completa (o que cada peça faz + passo a passo): **https://inematds.gith
 | 4 | 💬 lead-comenta | Página do material grátis de quem comenta + textos de resposta prontos | [guia](https://inematds.github.io/lead-comenta/guia/) |
 | 5 | 🧹 Curso | Entregue o trabalho chato a um agente — 8 aulas, pelo chat ou pelo terminal | [curso](https://inematds.github.io/trabalho-chato-ao-agente-v72/) |
 
+## Quanto custa
+
+O guia, as quatro ferramentas e o curso são gratuitos. Para os textos e o carrossel, você precisa de um plano pago do Claude (Pro ou acima): confira o preço no site oficial. A arte da capa usa sua conta do ChatGPT e é opcional. As ferramentas não usam chave de API nem cobram por uso.
+
+- **🧠 IA:** O Claude Code escreve manchetes, ideias, slides e o guia de quem comenta. O Codex faz a arte da capa, se você quiser. Cada um gasta o limite da sua conta.
+- **⚙️ Programa, sem IA:** O radar busca e pontua as notícias, o muse compara os vídeos dos seus canais e o carrossel desenha e confere os slides. Nada disso gasta IA.
+- **🔌 Serviço externo:** Sites de notícias, dados públicos do YouTube e GitHub, tudo sem custo. A página do material fica no ar de graça pelo GitHub Pages.
+
 ## O processo, do início ao fim
 
 | Passo | O quê | Comando | Quem faz |
